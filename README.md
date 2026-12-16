@@ -1,36 +1,13 @@
-<div align="center">
+# Daniel Glynn-Roe's portfolio
 
-# danielkgr.github.io
+Source for [danielkgr.github.io](https://danielkgr.github.io/), a static collection of legal engineering work, recorded runs, and tools.
 
-**The source of a one-page summary of my work on AI for legal practice**
-
-Single static page · No build step · GitHub Pages · MIT licence
-
-</div>
-
----
-
-## About
-
-The source of [danielkgr.github.io](https://danielkgr.github.io/), a one-page summary of my work on AI for legal practice.
-
-It is a single `index.html` with inline styles and no build step, so GitHub Pages serves it as it is.  `.nojekyll` turns Jekyll processing off.  The page follows the system's light or dark setting and works down to a 320-pixel phone screen.
-
-Every project it describes links to a public repository with its tests, its method, and what it has not yet measured.  When a project's status changes, update its card here and its row in the [profile README](https://github.com/Danielkgr/Danielkgr) together.
-
-## Layout
-
-```text
-danielkgr.github.io/
-  index.html     The whole page, with inline styles
-  og-image.png   Social preview image named in the page's metadata
-  .nojekyll      Turns Jekyll processing off on GitHub Pages
-  robots.txt     Allows all crawlers and points to the sitemap
-  sitemap.xml    Lists the one page
-  SECURITY.md    How to report a security problem
-  LICENSE        MIT licence text
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Licence
+Open [localhost:8000](http://localhost:8000) to preview.  GitHub Pages serves the HTML, stylesheet, and assets directly from `main`.  There is no build step.
 
-MIT.  See [LICENSE](LICENSE).
+The Legislation Monitor image comes from its [fictional demo](https://github.com/Danielkgr/legislation-monitor#quick-start).  When a published result changes, update the corresponding entry here and in the [GitHub profile](https://github.com/Danielkgr/Danielkgr).
+
+[MIT licence](LICENSE)
